@@ -1,0 +1,17 @@
+{
+    "row_count": 8,
+    "column_count": 6,
+    "cleaned_row_count": 7,
+    "missing_values": {
+        "id": 0,
+        "name": 1,
+        "email": 0,
+        "age": 1,
+        "country": 0,
+        "salary": 2
+    },
+    "duplicate_rows": 1,
+    "invalid_email_count": 1,
+    "invalid_age_count": 2,
+    "quality_score": 89.58
+}

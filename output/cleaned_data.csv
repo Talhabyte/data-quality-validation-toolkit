@@ -1,0 +1,8 @@
+id,name,email,age,country,salary
+1,Ali,ali@example.com,24.0,Pakistan,50000.0
+2,Sara,sara@example,22.0,Pakistan,60000.0
+3,John,john@example.com,,USA,70000.0
+4,Ayesha,ayesha@example.com,21.0,Pakistan,
+5,,mike@example.com,25.0,Canada,80000.0
+6,Emma,emma@example.com,-5.0,UK,90000.0
+7,David,david@example.com,200.0,USA,100000.0
